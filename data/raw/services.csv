@@ -1,0 +1,5 @@
+service,unit,unit_rate,tolerance_amount
+Voice,minute,1.8,0.01
+Data,MB,0.35,0.05
+SMS,message,0.25,0.01
+VAS,event,2.5,0.01

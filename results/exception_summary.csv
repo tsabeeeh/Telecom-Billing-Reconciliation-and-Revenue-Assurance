@@ -1,0 +1,8 @@
+exception_type,direction,records,abs_value,net_value
+Missing invoice line,Leakage,233,55170.7,-55170.7
+Duplicate invoice line,Over-billing,90,24848.01,24848.01
+Over-billed amount,Over-billing,72,5057.38,5057.38
+Under-billed amount,Leakage,76,4804.52,-4804.52
+Invoiced without rated CDR,Over-billing,45,1526.66,1526.66
+Matched - rounding,Matched,41,0.41,0.03
+Matched,Matched,41488,0.0,0.0

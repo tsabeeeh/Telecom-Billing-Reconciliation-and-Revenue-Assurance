@@ -1,0 +1,899 @@
+{
+  "control_totals": [
+    {
+      "rated_total": 11626570.22,
+      "invoiced_total": 11598027.08,
+      "difference": -28543.14,
+      "over_billing_total": 31432.27,
+      "leakage_total": 59975.41,
+      "leakage_rate_pct": 0.5158,
+      "records_compared": 42045
+    }
+  ],
+  "exception_summary": [
+    {
+      "exception_type": "Missing invoice line",
+      "direction": "Leakage",
+      "records": 233,
+      "abs_value": 55170.7,
+      "net_value": -55170.7
+    },
+    {
+      "exception_type": "Duplicate invoice line",
+      "direction": "Over-billing",
+      "records": 90,
+      "abs_value": 24848.01,
+      "net_value": 24848.01
+    },
+    {
+      "exception_type": "Over-billed amount",
+      "direction": "Over-billing",
+      "records": 72,
+      "abs_value": 5057.38,
+      "net_value": 5057.38
+    },
+    {
+      "exception_type": "Under-billed amount",
+      "direction": "Leakage",
+      "records": 76,
+      "abs_value": 4804.52,
+      "net_value": -4804.52
+    },
+    {
+      "exception_type": "Invoiced without rated CDR",
+      "direction": "Over-billing",
+      "records": 45,
+      "abs_value": 1526.66,
+      "net_value": 1526.66
+    },
+    {
+      "exception_type": "Matched - rounding",
+      "direction": "Matched",
+      "records": 41,
+      "abs_value": 0.41,
+      "net_value": 0.03
+    },
+    {
+      "exception_type": "Matched",
+      "direction": "Matched",
+      "records": 41488,
+      "abs_value": 0.0,
+      "net_value": 0.0
+    }
+  ],
+  "leakage_by_service": [
+    {
+      "service": "Data",
+      "exception_records": 167,
+      "abs_value": 88891.82,
+      "leakage_value": 58970.06,
+      "over_billing_value": 29921.76,
+      "service_rated_revenue": 11464738.0,
+      "leakage_rate_pct": 0.5144
+    },
+    {
+      "service": "Voice",
+      "exception_records": 292,
+      "abs_value": 2171.58,
+      "leakage_value": 963.92,
+      "over_billing_value": 1207.66,
+      "service_rated_revenue": 151681.51,
+      "leakage_rate_pct": 0.6355
+    },
+    {
+      "service": "VAS",
+      "exception_records": 21,
+      "abs_value": 193.96,
+      "leakage_value": 34.05,
+      "over_billing_value": 159.91,
+      "service_rated_revenue": 7794.21,
+      "leakage_rate_pct": 0.4369
+    },
+    {
+      "service": "SMS",
+      "exception_records": 36,
+      "abs_value": 149.91,
+      "leakage_value": 7.19,
+      "over_billing_value": 142.72,
+      "service_rated_revenue": 2356.5,
+      "leakage_rate_pct": 0.3051
+    }
+  ],
+  "aging": [
+    {
+      "week_start": "2026-10-26",
+      "service": "Data",
+      "exception_type": "Under-billed amount",
+      "records": 1,
+      "abs_value": 384.51
+    },
+    {
+      "week_start": "2026-10-26",
+      "service": "Data",
+      "exception_type": "Missing invoice line",
+      "records": 2,
+      "abs_value": 1252.58
+    },
+    {
+      "week_start": "2026-10-26",
+      "service": "Data",
+      "exception_type": "Duplicate invoice line",
+      "records": 2,
+      "abs_value": 1233.72
+    },
+    {
+      "week_start": "2026-10-26",
+      "service": "Data",
+      "exception_type": "Over-billed amount",
+      "records": 1,
+      "abs_value": 192.38
+    },
+    {
+      "week_start": "2026-10-26",
+      "service": "SMS",
+      "exception_type": "Missing invoice line",
+      "records": 2,
+      "abs_value": 1.25
+    },
+    {
+      "week_start": "2026-10-26",
+      "service": "Voice",
+      "exception_type": "Missing invoice line",
+      "records": 6,
+      "abs_value": 32.86
+    },
+    {
+      "week_start": "2026-10-26",
+      "service": "Voice",
+      "exception_type": "Under-billed amount",
+      "records": 1,
+      "abs_value": 2.4
+    },
+    {
+      "week_start": "2026-11-02",
+      "service": "Data",
+      "exception_type": "Missing invoice line",
+      "records": 17,
+      "abs_value": 11361.3
+    },
+    {
+      "week_start": "2026-11-02",
+      "service": "Data",
+      "exception_type": "Over-billed amount",
+      "records": 8,
+      "abs_value": 736.65
+    },
+    {
+      "week_start": "2026-11-02",
+      "service": "Data",
+      "exception_type": "Under-billed amount",
+      "records": 3,
+      "abs_value": 987.22
+    },
+    {
+      "week_start": "2026-11-02",
+      "service": "Data",
+      "exception_type": "Duplicate invoice line",
+      "records": 7,
+      "abs_value": 3921.74
+    },
+    {
+      "week_start": "2026-11-02",
+      "service": "SMS",
+      "exception_type": "Over-billed amount",
+      "records": 1,
+      "abs_value": 0.01
+    },
+    {
+      "week_start": "2026-11-02",
+      "service": "SMS",
+      "exception_type": "Under-billed amount",
+      "records": 3,
+      "abs_value": 0.64
+    },
+    {
+      "week_start": "2026-11-02",
+      "service": "SMS",
+      "exception_type": "Duplicate invoice line",
+      "records": 1,
+      "abs_value": 0.5
+    },
+    {
+      "week_start": "2026-11-02",
+      "service": "VAS",
+      "exception_type": "Missing invoice line",
+      "records": 2,
+      "abs_value": 7.55
+    },
+    {
+      "week_start": "2026-11-02",
+      "service": "VAS",
+      "exception_type": "Under-billed amount",
+      "records": 1,
+      "abs_value": 1.29
+    },
+    {
+      "week_start": "2026-11-02",
+      "service": "VAS",
+      "exception_type": "Duplicate invoice line",
+      "records": 1,
+      "abs_value": 3.17
+    },
+    {
+      "week_start": "2026-11-02",
+      "service": "Voice",
+      "exception_type": "Duplicate invoice line",
+      "records": 11,
+      "abs_value": 56.92
+    },
+    {
+      "week_start": "2026-11-02",
+      "service": "Voice",
+      "exception_type": "Under-billed amount",
+      "records": 5,
+      "abs_value": 9.97
+    },
+    {
+      "week_start": "2026-11-02",
+      "service": "Voice",
+      "exception_type": "Over-billed amount",
+      "records": 9,
+      "abs_value": 10.38
+    },
+    {
+      "week_start": "2026-11-02",
+      "service": "Voice",
+      "exception_type": "Missing invoice line",
+      "records": 34,
+      "abs_value": 188.8
+    },
+    {
+      "week_start": "2026-11-09",
+      "service": "Data",
+      "exception_type": "Over-billed amount",
+      "records": 4,
+      "abs_value": 3041.33
+    },
+    {
+      "week_start": "2026-11-09",
+      "service": "Data",
+      "exception_type": "Duplicate invoice line",
+      "records": 9,
+      "abs_value": 7536.3
+    },
+    {
+      "week_start": "2026-11-09",
+      "service": "Data",
+      "exception_type": "Under-billed amount",
+      "records": 6,
+      "abs_value": 1165.76
+    },
+    {
+      "week_start": "2026-11-09",
+      "service": "Data",
+      "exception_type": "Missing invoice line",
+      "records": 20,
+      "abs_value": 15274.25
+    },
+    {
+      "week_start": "2026-11-09",
+      "service": "SMS",
+      "exception_type": "Missing invoice line",
+      "records": 4,
+      "abs_value": 2.0
+    },
+    {
+      "week_start": "2026-11-09",
+      "service": "SMS",
+      "exception_type": "Under-billed amount",
+      "records": 4,
+      "abs_value": 0.42
+    },
+    {
+      "week_start": "2026-11-09",
+      "service": "SMS",
+      "exception_type": "Duplicate invoice line",
+      "records": 1,
+      "abs_value": 0.75
+    },
+    {
+      "week_start": "2026-11-09",
+      "service": "SMS",
+      "exception_type": "Over-billed amount",
+      "records": 1,
+      "abs_value": 0.18
+    },
+    {
+      "week_start": "2026-11-09",
+      "service": "VAS",
+      "exception_type": "Missing invoice line",
+      "records": 1,
+      "abs_value": 3.77
+    },
+    {
+      "week_start": "2026-11-09",
+      "service": "VAS",
+      "exception_type": "Over-billed amount",
+      "records": 1,
+      "abs_value": 1.17
+    },
+    {
+      "week_start": "2026-11-09",
+      "service": "Voice",
+      "exception_type": "Duplicate invoice line",
+      "records": 7,
+      "abs_value": 53.63
+    },
+    {
+      "week_start": "2026-11-09",
+      "service": "Voice",
+      "exception_type": "Under-billed amount",
+      "records": 10,
+      "abs_value": 22.94
+    },
+    {
+      "week_start": "2026-11-09",
+      "service": "Voice",
+      "exception_type": "Over-billed amount",
+      "records": 7,
+      "abs_value": 11.85
+    },
+    {
+      "week_start": "2026-11-09",
+      "service": "Voice",
+      "exception_type": "Missing invoice line",
+      "records": 33,
+      "abs_value": 229.47
+    },
+    {
+      "week_start": "2026-11-16",
+      "service": "Data",
+      "exception_type": "Duplicate invoice line",
+      "records": 7,
+      "abs_value": 6830.88
+    },
+    {
+      "week_start": "2026-11-16",
+      "service": "Data",
+      "exception_type": "Missing invoice line",
+      "records": 11,
+      "abs_value": 5943.02
+    },
+    {
+      "week_start": "2026-11-16",
+      "service": "Data",
+      "exception_type": "Under-billed amount",
+      "records": 6,
+      "abs_value": 1100.32
+    },
+    {
+      "week_start": "2026-11-16",
+      "service": "Data",
+      "exception_type": "Over-billed amount",
+      "records": 2,
+      "abs_value": 182.11
+    },
+    {
+      "week_start": "2026-11-16",
+      "service": "SMS",
+      "exception_type": "Under-billed amount",
+      "records": 1,
+      "abs_value": 0.01
+    },
+    {
+      "week_start": "2026-11-16",
+      "service": "SMS",
+      "exception_type": "Over-billed amount",
+      "records": 2,
+      "abs_value": 0.31
+    },
+    {
+      "week_start": "2026-11-16",
+      "service": "SMS",
+      "exception_type": "Missing invoice line",
+      "records": 1,
+      "abs_value": 0.5
+    },
+    {
+      "week_start": "2026-11-16",
+      "service": "SMS",
+      "exception_type": "Duplicate invoice line",
+      "records": 3,
+      "abs_value": 2.25
+    },
+    {
+      "week_start": "2026-11-16",
+      "service": "VAS",
+      "exception_type": "Over-billed amount",
+      "records": 1,
+      "abs_value": 1.16
+    },
+    {
+      "week_start": "2026-11-16",
+      "service": "VAS",
+      "exception_type": "Missing invoice line",
+      "records": 2,
+      "abs_value": 4.8
+    },
+    {
+      "week_start": "2026-11-16",
+      "service": "VAS",
+      "exception_type": "Under-billed amount",
+      "records": 2,
+      "abs_value": 1.59
+    },
+    {
+      "week_start": "2026-11-16",
+      "service": "Voice",
+      "exception_type": "Under-billed amount",
+      "records": 10,
+      "abs_value": 9.26
+    },
+    {
+      "week_start": "2026-11-16",
+      "service": "Voice",
+      "exception_type": "Over-billed amount",
+      "records": 12,
+      "abs_value": 21.09
+    },
+    {
+      "week_start": "2026-11-16",
+      "service": "Voice",
+      "exception_type": "Duplicate invoice line",
+      "records": 12,
+      "abs_value": 86.05
+    },
+    {
+      "week_start": "2026-11-16",
+      "service": "Voice",
+      "exception_type": "Missing invoice line",
+      "records": 31,
+      "abs_value": 180.99
+    },
+    {
+      "week_start": "2026-11-23",
+      "service": "Data",
+      "exception_type": "Duplicate invoice line",
+      "records": 7,
+      "abs_value": 5001.15
+    },
+    {
+      "week_start": "2026-11-23",
+      "service": "Data",
+      "exception_type": "Under-billed amount",
+      "records": 6,
+      "abs_value": 921.98
+    },
+    {
+      "week_start": "2026-11-23",
+      "service": "Data",
+      "exception_type": "Missing invoice line",
+      "records": 20,
+      "abs_value": 17102.83
+    },
+    {
+      "week_start": "2026-11-23",
+      "service": "Data",
+      "exception_type": "Over-billed amount",
+      "records": 5,
+      "abs_value": 535.0
+    },
+    {
+      "week_start": "2026-11-23",
+      "service": "SMS",
+      "exception_type": "Missing invoice line",
+      "records": 3,
+      "abs_value": 2.25
+    },
+    {
+      "week_start": "2026-11-23",
+      "service": "SMS",
+      "exception_type": "Under-billed amount",
+      "records": 1,
+      "abs_value": 0.12
+    },
+    {
+      "week_start": "2026-11-23",
+      "service": "SMS",
+      "exception_type": "Over-billed amount",
+      "records": 2,
+      "abs_value": 0.23
+    },
+    {
+      "week_start": "2026-11-23",
+      "service": "SMS",
+      "exception_type": "Duplicate invoice line",
+      "records": 1,
+      "abs_value": 0.5
+    },
+    {
+      "week_start": "2026-11-23",
+      "service": "VAS",
+      "exception_type": "Duplicate invoice line",
+      "records": 1,
+      "abs_value": 6.0
+    },
+    {
+      "week_start": "2026-11-23",
+      "service": "VAS",
+      "exception_type": "Over-billed amount",
+      "records": 2,
+      "abs_value": 1.63
+    },
+    {
+      "week_start": "2026-11-23",
+      "service": "VAS",
+      "exception_type": "Missing invoice line",
+      "records": 2,
+      "abs_value": 10.8
+    },
+    {
+      "week_start": "2026-11-23",
+      "service": "Voice",
+      "exception_type": "Under-billed amount",
+      "records": 15,
+      "abs_value": 25.37
+    },
+    {
+      "week_start": "2026-11-23",
+      "service": "Voice",
+      "exception_type": "Missing invoice line",
+      "records": 34,
+      "abs_value": 253.78
+    },
+    {
+      "week_start": "2026-11-23",
+      "service": "Voice",
+      "exception_type": "Over-billed amount",
+      "records": 10,
+      "abs_value": 15.9
+    },
+    {
+      "week_start": "2026-11-23",
+      "service": "Voice",
+      "exception_type": "Duplicate invoice line",
+      "records": 16,
+      "abs_value": 99.22
+    },
+    {
+      "week_start": "2026-11-30",
+      "service": "Data",
+      "exception_type": "Missing invoice line",
+      "records": 6,
+      "abs_value": 3305.57
+    },
+    {
+      "week_start": "2026-11-30",
+      "service": "Data",
+      "exception_type": "Under-billed amount",
+      "records": 1,
+      "abs_value": 170.72
+    },
+    {
+      "week_start": "2026-11-30",
+      "service": "Data",
+      "exception_type": "Over-billed amount",
+      "records": 3,
+      "abs_value": 305.99
+    },
+    {
+      "week_start": "2026-11-30",
+      "service": "SMS",
+      "exception_type": "Over-billed amount",
+      "records": 1,
+      "abs_value": 0.01
+    },
+    {
+      "week_start": "2026-11-30",
+      "service": "VAS",
+      "exception_type": "Missing invoice line",
+      "records": 1,
+      "abs_value": 4.25
+    },
+    {
+      "week_start": "2026-11-30",
+      "service": "VAS",
+      "exception_type": "Duplicate invoice line",
+      "records": 1,
+      "abs_value": 2.9
+    },
+    {
+      "week_start": "2026-11-30",
+      "service": "Voice",
+      "exception_type": "Missing invoice line",
+      "records": 1,
+      "abs_value": 8.08
+    },
+    {
+      "week_start": "2026-11-30",
+      "service": "Voice",
+      "exception_type": "Duplicate invoice line",
+      "records": 3,
+      "abs_value": 12.33
+    },
+    {
+      "week_start": "no rated CDR",
+      "service": "Data",
+      "exception_type": "Invoiced without rated CDR",
+      "records": 13,
+      "abs_value": 404.51
+    },
+    {
+      "week_start": "no rated CDR",
+      "service": "SMS",
+      "exception_type": "Invoiced without rated CDR",
+      "records": 4,
+      "abs_value": 137.98
+    },
+    {
+      "week_start": "no rated CDR",
+      "service": "VAS",
+      "exception_type": "Invoiced without rated CDR",
+      "records": 3,
+      "abs_value": 143.88
+    },
+    {
+      "week_start": "no rated CDR",
+      "service": "Voice",
+      "exception_type": "Invoiced without rated CDR",
+      "records": 25,
+      "abs_value": 840.29
+    }
+  ],
+  "tolerance_effect": [
+    {
+      "exception_type": "Matched",
+      "records": 41488,
+      "abs_value": 0.0
+    },
+    {
+      "exception_type": "Matched - rounding",
+      "records": 41,
+      "abs_value": 0.41
+    }
+  ],
+  "top_exceptions": [
+    {
+      "cdr_id": "CDR00006398",
+      "service": "Data",
+      "exception_type": "Missing invoice line",
+      "rated_amount": 3974.07,
+      "invoiced_amount": null,
+      "invoice_lines": null,
+      "amount_delta": -3974.07,
+      "event_date": 1794268800
+    },
+    {
+      "cdr_id": "CDR00032722",
+      "service": "Data",
+      "exception_type": "Duplicate invoice line",
+      "rated_amount": 3912.54,
+      "invoiced_amount": 7825.08,
+      "invoice_lines": 2,
+      "amount_delta": 3912.54,
+      "event_date": 1794528000
+    },
+    {
+      "cdr_id": "CDR00029015",
+      "service": "Data",
+      "exception_type": "Duplicate invoice line",
+      "rated_amount": 3432.69,
+      "invoiced_amount": 6865.38,
+      "invoice_lines": 2,
+      "amount_delta": 3432.69,
+      "event_date": 1794873600
+    },
+    {
+      "cdr_id": "CDR00014115",
+      "service": "Data",
+      "exception_type": "Missing invoice line",
+      "rated_amount": 2828.57,
+      "invoiced_amount": null,
+      "invoice_lines": null,
+      "amount_delta": -2828.57,
+      "event_date": 1795910400
+    },
+    {
+      "cdr_id": "CDR00024581",
+      "service": "Data",
+      "exception_type": "Missing invoice line",
+      "rated_amount": 2797.05,
+      "invoiced_amount": null,
+      "invoice_lines": null,
+      "amount_delta": -2797.05,
+      "event_date": 1795910400
+    },
+    {
+      "cdr_id": "CDR00036699",
+      "service": "Data",
+      "exception_type": "Missing invoice line",
+      "rated_amount": 2751.24,
+      "invoiced_amount": null,
+      "invoice_lines": null,
+      "amount_delta": -2751.24,
+      "event_date": 1793923200
+    },
+    {
+      "cdr_id": "CDR00009581",
+      "service": "Data",
+      "exception_type": "Over-billed amount",
+      "rated_amount": 14390.16,
+      "invoiced_amount": 16980.39,
+      "invoice_lines": 1,
+      "amount_delta": 2590.23,
+      "event_date": 1794700800
+    },
+    {
+      "cdr_id": "CDR00000174",
+      "service": "Data",
+      "exception_type": "Missing invoice line",
+      "rated_amount": 2526.14,
+      "invoiced_amount": null,
+      "invoice_lines": null,
+      "amount_delta": -2526.14,
+      "event_date": 1795651200
+    },
+    {
+      "cdr_id": "CDR00004365",
+      "service": "Data",
+      "exception_type": "Missing invoice line",
+      "rated_amount": 2497.63,
+      "invoiced_amount": null,
+      "invoice_lines": null,
+      "amount_delta": -2497.63,
+      "event_date": 1795651200
+    },
+    {
+      "cdr_id": "CDR00024113",
+      "service": "Data",
+      "exception_type": "Missing invoice line",
+      "rated_amount": 2445.62,
+      "invoiced_amount": null,
+      "invoice_lines": null,
+      "amount_delta": -2445.62,
+      "event_date": 1794960000
+    },
+    {
+      "cdr_id": "CDR00021998",
+      "service": "Data",
+      "exception_type": "Duplicate invoice line",
+      "rated_amount": 2184.31,
+      "invoiced_amount": 4368.62,
+      "invoice_lines": 2,
+      "amount_delta": 2184.31,
+      "event_date": 1795478400
+    },
+    {
+      "cdr_id": "CDR00015230",
+      "service": "Data",
+      "exception_type": "Missing invoice line",
+      "rated_amount": 2115.76,
+      "invoiced_amount": null,
+      "invoice_lines": null,
+      "amount_delta": -2115.76,
+      "event_date": 1793836800
+    },
+    {
+      "cdr_id": "CDR00030528",
+      "service": "Data",
+      "exception_type": "Missing invoice line",
+      "rated_amount": 2073.46,
+      "invoiced_amount": null,
+      "invoice_lines": null,
+      "amount_delta": -2073.46,
+      "event_date": 1794441600
+    },
+    {
+      "cdr_id": "CDR00006218",
+      "service": "Data",
+      "exception_type": "Missing invoice line",
+      "rated_amount": 1998.85,
+      "invoiced_amount": null,
+      "invoice_lines": null,
+      "amount_delta": -1998.85,
+      "event_date": 1793577600
+    },
+    {
+      "cdr_id": "CDR00030811",
+      "service": "Data",
+      "exception_type": "Duplicate invoice line",
+      "rated_amount": 1668.93,
+      "invoiced_amount": 3337.86,
+      "invoice_lines": 2,
+      "amount_delta": 1668.93,
+      "event_date": 1795305600
+    },
+    {
+      "cdr_id": "CDR00009451",
+      "service": "Data",
+      "exception_type": "Missing invoice line",
+      "rated_amount": 1507.79,
+      "invoiced_amount": null,
+      "invoice_lines": null,
+      "amount_delta": -1507.79,
+      "event_date": 1794614400
+    },
+    {
+      "cdr_id": "CDR00040689",
+      "service": "Data",
+      "exception_type": "Missing invoice line",
+      "rated_amount": 1469.77,
+      "invoiced_amount": null,
+      "invoice_lines": null,
+      "amount_delta": -1469.77,
+      "event_date": 1795996800
+    },
+    {
+      "cdr_id": "CDR00016977",
+      "service": "Data",
+      "exception_type": "Duplicate invoice line",
+      "rated_amount": 1266.32,
+      "invoiced_amount": 2532.64,
+      "invoice_lines": 2,
+      "amount_delta": 1266.32,
+      "event_date": 1793836800
+    },
+    {
+      "cdr_id": "CDR00018404",
+      "service": "Data",
+      "exception_type": "Missing invoice line",
+      "rated_amount": 1254.77,
+      "invoiced_amount": null,
+      "invoice_lines": null,
+      "amount_delta": -1254.77,
+      "event_date": 1794355200
+    },
+    {
+      "cdr_id": "CDR00016923",
+      "service": "Data",
+      "exception_type": "Missing invoice line",
+      "rated_amount": 1208.71,
+      "invoiced_amount": null,
+      "invoice_lines": null,
+      "amount_delta": -1208.71,
+      "event_date": 1795737600
+    }
+  ],
+  "detection": [
+    {
+      "issue": "amount_mismatch",
+      "seeded": 133,
+      "caught_by_any_rule": 133.0,
+      "caught_by_expected_rule": 66.0,
+      "recall_any_rule_pct": 100.0,
+      "recall_expected_rule_pct": 49.6
+    },
+    {
+      "issue": "duplicate_invoice",
+      "seeded": 90,
+      "caught_by_any_rule": 90.0,
+      "caught_by_expected_rule": 90.0,
+      "recall_any_rule_pct": 100.0,
+      "recall_expected_rule_pct": 100.0
+    },
+    {
+      "issue": "missing_invoice_line",
+      "seeded": 188,
+      "caught_by_any_rule": 188.0,
+      "caught_by_expected_rule": 188.0,
+      "recall_any_rule_pct": 100.0,
+      "recall_expected_rule_pct": 100.0
+    },
+    {
+      "issue": "rounding",
+      "seeded": 56,
+      "caught_by_any_rule": 56.0,
+      "caught_by_expected_rule": 41.0,
+      "recall_any_rule_pct": 100.0,
+      "recall_expected_rule_pct": 73.2
+    },
+    {
+      "issue": "phantom_line_seeded",
+      "seeded": 45,
+      "caught_by_any_rule": 45.0,
+      "caught_by_expected_rule": 45.0,
+      "recall_any_rule_pct": 100.0,
+      "recall_expected_rule_pct": 100.0
+    }
+  ]
+}

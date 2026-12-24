@@ -1,0 +1,5 @@
+service,exception_records,abs_value,leakage_value,over_billing_value,service_rated_revenue,leakage_rate_pct
+Data,167,88891.82,58970.06,29921.76,11464738.0,0.5144
+Voice,292,2171.58,963.92,1207.66,151681.51,0.6355
+VAS,21,193.96,34.05,159.91,7794.21,0.4369
+SMS,36,149.91,7.19,142.72,2356.5,0.3051

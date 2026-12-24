@@ -1,0 +1,6 @@
+rule_id,rule,tolerance,treatment
+1,Amount difference inside tolerance,per service (services.csv),"matched, flagged as rounding"
+2,Rated CDR with no invoice line,any,leakage
+3,Invoice line with no rated CDR,any,over-billing risk
+4,Same CDR invoiced more than once,any,over-billing
+5,Amount difference above tolerance,per service,"leakage if under-billed, over-billing if over-billed"

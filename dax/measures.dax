@@ -1,0 +1,28 @@
+// Billing reconciliation - Power BI measures
+// Model: FactRatedCdr (cdr grain) + FactInvoiceLine (invoice line grain) + vw_Reconciliation
+// (one row per cdr_id after the full outer join) + DimService, DimExceptionType, DimDate.
+
+Rated Revenue = SUM ( FactRatedCdr[amount] )
+Invoiced Revenue = SUM ( FactInvoiceLine[amount] )
+Difference = [Invoiced Revenue] - [Rated Revenue]
+
+Leakage = SUMX ( FILTER ( vw_Reconciliation, vw_Reconciliation[amount_delta] < 0 ), -vw_Reconciliation[amount_delta] )
+Over-billing = SUMX ( FILTER ( vw_Reconciliation, vw_Reconciliation[amount_delta] > 0 ), vw_Reconciliation[amount_delta] )
+Leakage Rate % = DIVIDE ( [Leakage], [Rated Revenue] )
+
+Tie-out Residual = [Difference] - ( [Over-billing] - [Leakage] )
+
+// Anything but zero here is a defect in the reconciliation, not a business finding.
+Tie-out Status = IF ( ABS ( [Tie-out Residual] ) < 0.02, "Tied", "BROKEN - do not publish" )
+
+Exception Records =
+CALCULATE ( COUNTROWS ( vw_Reconciliation ), vw_Reconciliation[exception_type] <> "Matched" )
+
+Exception Value = SUMX (
+    FILTER ( vw_Reconciliation, vw_Reconciliation[exception_type] <> "Matched" ),
+    ABS ( vw_Reconciliation[amount_delta] )
+)
+
+Exception Rate % = DIVIDE ( [Exception Records], COUNTROWS ( vw_Reconciliation ) )
+Matched Rate % = 1 - [Exception Rate %]
+Top Exception (SDG) = MAXX ( vw_Reconciliation, ABS ( vw_Reconciliation[amount_delta] ) )

@@ -1,0 +1,21 @@
+cdr_id,service,exception_type,rated_amount,invoiced_amount,invoice_lines,amount_delta,event_date
+CDR00006398,Data,Missing invoice line,3974.07,,,-3974.07,2026-11-10
+CDR00032722,Data,Duplicate invoice line,3912.54,7825.08,2,3912.54,2026-11-13
+CDR00029015,Data,Duplicate invoice line,3432.69,6865.38,2,3432.69,2026-11-17
+CDR00014115,Data,Missing invoice line,2828.57,,,-2828.57,2026-11-29
+CDR00024581,Data,Missing invoice line,2797.05,,,-2797.05,2026-11-29
+CDR00036699,Data,Missing invoice line,2751.24,,,-2751.24,2026-11-06
+CDR00009581,Data,Over-billed amount,14390.16,16980.39,1,2590.23,2026-11-15
+CDR00000174,Data,Missing invoice line,2526.14,,,-2526.14,2026-11-26
+CDR00004365,Data,Missing invoice line,2497.63,,,-2497.63,2026-11-26
+CDR00024113,Data,Missing invoice line,2445.62,,,-2445.62,2026-11-18
+CDR00021998,Data,Duplicate invoice line,2184.31,4368.62,2,2184.31,2026-11-24
+CDR00015230,Data,Missing invoice line,2115.76,,,-2115.76,2026-11-05
+CDR00030528,Data,Missing invoice line,2073.46,,,-2073.46,2026-11-12
+CDR00006218,Data,Missing invoice line,1998.85,,,-1998.85,2026-11-02
+CDR00030811,Data,Duplicate invoice line,1668.93,3337.86,2,1668.93,2026-11-22
+CDR00009451,Data,Missing invoice line,1507.79,,,-1507.79,2026-11-14
+CDR00040689,Data,Missing invoice line,1469.77,,,-1469.77,2026-11-30
+CDR00016977,Data,Duplicate invoice line,1266.32,2532.64,2,1266.32,2026-11-05
+CDR00018404,Data,Missing invoice line,1254.77,,,-1254.77,2026-11-11
+CDR00016923,Data,Missing invoice line,1208.71,,,-1208.71,2026-11-27
