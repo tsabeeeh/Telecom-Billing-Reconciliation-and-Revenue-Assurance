@@ -12,6 +12,13 @@ not employment, and no operator data is used. Every number below comes from
 ![Control total waterfall](previews/fig1_control_total_waterfall.png)
 ![Exception summary](previews/fig2_exception_summary.png)
 
+## Live dashboard
+
+[Open the interactive dashboard](https://files.instinct.com/i1a3zj234y4m-five-live-dashboards-from-my-bi/billing) to filter by service: leakage, over-billing, exception types and how the exceptions age week by week.
+
+It is built from this repository's own output tables, so the filters change the view and never the numbers.
+
+
 ## The business ask
 
 *"Finance says we billed 11.6 million and rating says we earned 11.63 million. Before I sign the
@@ -111,3 +118,7 @@ python3 pipeline/run_all.py             # reconciles, checks detection, renders 
 scripts in `sql/`. The T-SQL is written for SQL Server 2022 and was not executed in this
 environment; the executed path, and therefore every number above and every image in `previews/`,
 is the DuckDB one.
+
+## Tools
+
+SQL Server and T-SQL · Power BI and DAX · Python · DuckDB where the project uses it.
